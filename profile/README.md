@@ -2,7 +2,7 @@
 
 Techtool Pro mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Techtool Pro mac](https://img.shields.io/badge/Download-Techtool_Pro_mac-blueviolet)](https://metarefund.com/)
+[![Download Techtool Pro mac](https://img.shields.io/badge/Download-Techtool_Pro_mac-blueviolet)](https://umutcatalbas19695.github.io/.github/Techtool-Pro)
 
 ---
 
